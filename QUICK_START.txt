@@ -1,0 +1,92 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                    LEGAL.ai - Setup Quick Reference              ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📦 STEP 1: DOWNLOAD
+─────────────────────────────────────────────────────────────────
+   Download: legal-ai-project.zip
+   Extract to: Any folder on your computer
+
+📥 STEP 2: INSTALL NODE.JS (if not already installed)
+─────────────────────────────────────────────────────────────────
+   Visit: https://nodejs.org/
+   Download: LTS version (Long Term Support)
+   Install: Follow the installer
+
+✅ STEP 3: RUN SETUP
+─────────────────────────────────────────────────────────────────
+   Windows:
+   1. Open the legal-ai folder
+   2. Double-click: setup.bat
+   3. Wait for installation to complete
+
+   Mac/Linux:
+   1. Open Terminal
+   2. Navigate to legal-ai folder: cd path/to/legal-ai
+   3. Run: chmod +x setup.sh && ./setup.sh
+
+🚀 STEP 4: START THE APP
+─────────────────────────────────────────────────────────────────
+   In the legal-ai folder, run:
+   
+   pnpm dev
+   
+   Or on Windows, you can create a start.bat file with:
+   @echo off
+   pnpm dev
+   pause
+
+🌐 STEP 5: OPEN IN BROWSER
+─────────────────────────────────────────────────────────────────
+   Open your browser and go to:
+   
+   http://localhost:5173/
+   
+   You should see your LEGAL.ai app! 🎉
+
+💡 USEFUL COMMANDS
+─────────────────────────────────────────────────────────────────
+   pnpm dev         → Start development server
+   pnpm build       → Build for production
+   pnpm preview     → Preview production build
+   
+   Ctrl+C           → Stop the development server
+
+📁 IMPORTANT FILES
+─────────────────────────────────────────────────────────────────
+   README.md        → Full documentation
+   SETUP_GUIDE.md   → Detailed setup instructions
+   setup.bat        → Windows automated setup
+   setup.sh         → Mac/Linux automated setup
+
+🆘 TROUBLESHOOTING
+─────────────────────────────────────────────────────────────────
+   Problem: "node is not recognized"
+   Solution: Install Node.js from nodejs.org
+   
+   Problem: "pnpm is not recognized"
+   Solution: Run: npm install -g pnpm
+   
+   Problem: Port 5173 is in use
+   Solution: Vite will automatically use next available port
+   
+   Problem: Dependencies fail to install
+   Solution: Delete node_modules folder and run: pnpm install
+
+🔧 CUSTOMIZATION
+─────────────────────────────────────────────────────────────────
+   • Edit components in: src/components/
+   • Change colors in: tailwind.config.js
+   • Modify styles in: component files (Tailwind classes)
+   • Add pages in: App.tsx
+
+📚 DOCUMENTATION
+─────────────────────────────────────────────────────────────────
+   React:       https://react.dev/
+   Tailwind:    https://tailwindcss.com/
+   shadcn/ui:   https://ui.shadcn.com/
+   Vite:        https://vitejs.dev/
+
+═══════════════════════════════════════════════════════════════════
+   Need more help? Check SETUP_GUIDE.md for detailed instructions
+═══════════════════════════════════════════════════════════════════

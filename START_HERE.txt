@@ -1,0 +1,84 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║                    📦 START HERE 📦                              ║
+║                                                                  ║
+║               Welcome to LEGAL.ai Setup!                         ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+
+🎯 QUICK START (3 Steps):
+
+   1️⃣  Install Node.js (if needed)
+       → Visit: https://nodejs.org/
+       → Download & install the LTS version
+
+   2️⃣  Run Setup (one time)
+       Windows: Double-click setup.bat
+       Mac/Linux: Run ./setup.sh in terminal
+
+   3️⃣  Start the App
+       Windows: Double-click start.bat  
+       Mac/Linux: Run ./start.sh in terminal
+
+
+📚 DOCUMENTATION FILES:
+
+   📄 CHECKLIST.txt        ← Step-by-step checklist
+   📄 INSTALLATION.md      ← Complete installation guide
+   📄 FLOW_DIAGRAM.txt     ← Visual installation flow
+   📄 QUICK_START.txt      ← Quick reference card
+   📄 SETUP_GUIDE.md       ← Detailed setup documentation
+   📄 README.md            ← Project overview
+
+
+🚀 HELPFUL SCRIPTS:
+
+   ⚙️  setup.bat / setup.sh    ← Run ONCE (first time)
+   🎮 start.bat / start.sh     ← Run EVERY TIME
+
+
+💡 FIRST TIME USERS:
+
+   Start with: CHECKLIST.txt
+   → Follow each step
+   → Check boxes as you go
+   → You'll be done in ~15 minutes!
+
+
+🆘 HAVING ISSUES?
+
+   Check: INSTALLATION.md
+   → Comprehensive troubleshooting guide
+   → Common problems & solutions
+   → Detailed explanations
+
+
+🎓 WANT TO LEARN MORE?
+
+   Check: README.md
+   → Project structure
+   → Tech stack details
+   → Development guide
+   → Deployment options
+
+
+═══════════════════════════════════════════════════════════════════
+
+                    🎉 READY TO BEGIN? 🎉
+
+              Open CHECKLIST.txt and follow along!
+
+═══════════════════════════════════════════════════════════════════
+
+
+REMEMBER: You only need to run setup ONCE.
+After that, just use start.bat (or start.sh) each time!
+
+
+Questions? Check the documentation files above.
+They have everything you need to get started!
+
+
+Happy coding! 💙
+

@@ -1,0 +1,161 @@
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                    LEGAL.ai Installation Flow                          ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  STEP 1: Prerequisites                                                  │
+└─────────────────────────────────────────────────────────────────────────┘
+   
+   ┌──────────────────┐
+   │  Install Node.js │  → Download from nodejs.org
+   │   (if needed)    │  → Run installer
+   └──────────────────┘  → Verify: node --version
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  STEP 2: Get the Project                                                │
+└─────────────────────────────────────────────────────────────────────────┘
+
+   ┌───────────────────────┐
+   │  Download             │
+   │  legal-ai-project.zip │
+   └───────────────────────┘
+            │
+            ↓
+   ┌───────────────────────┐
+   │  Extract to Desktop   │
+   │  or Documents folder  │
+   └───────────────────────┘
+            │
+            ↓
+   ┌───────────────────────┐
+   │  You now have:        │
+   │  📁 legal-ai/         │
+   └───────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  STEP 3: Setup (One-Time)                                               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+   ╔════════════════════╗     ╔════════════════════╗
+   ║     WINDOWS        ║     ║    MAC / LINUX     ║
+   ╚════════════════════╝     ╚════════════════════╝
+           │                            │
+           ↓                            ↓
+   Double-click:              Open Terminal:
+   📄 setup.bat               $ cd legal-ai
+                              $ ./setup.sh
+           │                            │
+           └────────────┬───────────────┘
+                        ↓
+             ┌────────────────────┐
+             │  Setup installs:   │
+             │  • pnpm            │
+             │  • Dependencies    │
+             │  • UI Components   │
+             └────────────────────┘
+                        │
+                        ↓
+             ┌────────────────────┐
+             │  ✅ Setup Complete!│
+             └────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  STEP 4: Start the App (Every Time)                                     │
+└─────────────────────────────────────────────────────────────────────────┘
+
+   ╔═══════════════════════╗     ╔═══════════════════════╗
+   ║  EASY WAY (Recommended)║     ║  MANUAL WAY           ║
+   ╚═══════════════════════╝     ╚═══════════════════════╝
+              │                              │
+              ↓                              ↓
+   Windows:                       Any OS:
+   📄 Double-click start.bat      $ cd legal-ai
+                                  $ pnpm dev
+   Mac/Linux:                           
+   $ ./start.sh                          
+              │                              │
+              └──────────────┬───────────────┘
+                             ↓
+                  ┌─────────────────────┐
+                  │  Server starts...   │
+                  │  Port: 5173         │
+                  └─────────────────────┘
+                             │
+                             ↓
+                  ┌─────────────────────┐
+                  │  Browser opens to:  │
+                  │  localhost:5173     │
+                  └─────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  STEP 5: Use the App!                                                   │
+└─────────────────────────────────────────────────────────────────────────┘
+
+   ┌──────────────────────────────────────────────────────────────────┐
+   │  🏠 Dashboard              📊 View case statistics               │
+   │  📁 Case Management        📝 Add/edit case details              │
+   │  📄 Documents              ⬆️  Upload PDFs, images               │
+   │  🤖 AI Assistant           💬 Chat with Claude AI                │
+   │  👥 Team Management        👨‍💼 Manage lawyers, staff             │
+   │  💰 Billing                💵 Track invoices                     │
+   └──────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  To Stop the App                                                        │
+└─────────────────────────────────────────────────────────────────────────┘
+
+   In the terminal window:
+   Press: Ctrl + C
+
+   ┌─────────────────────┐
+   │  Server stopped     │
+   └─────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+📁 PROJECT STRUCTURE:
+
+legal-ai/
+├── 📄 INSTALLATION.md      ← YOU ARE HERE (detailed guide)
+├── 📄 QUICK_START.txt      ← Quick reference card
+├── 📄 SETUP_GUIDE.md       ← Comprehensive setup docs
+├── 📄 README.md            ← Project overview
+├── ⚙️  setup.bat/setup.sh  ← One-time setup scripts
+├── 🚀 start.bat/start.sh   ← Quick start scripts
+└── 📁 src/                 ← Source code
+    ├── 📁 components/      ← React components
+    │   ├── Sidebar.tsx
+    │   ├── Dashboard.tsx
+    │   ├── CaseDetail.tsx
+    │   └── AIAssistant.tsx
+    └── App.tsx             ← Main app
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 REMEMBER:
+
+1. Run setup.bat/setup.sh ONCE (first time only)
+2. Use start.bat/start.sh EVERY TIME you want to use the app
+3. Keep the terminal window OPEN while using the app
+4. Press Ctrl+C to STOP the server
+
+═══════════════════════════════════════════════════════════════════════════
+
+🆘 NEED HELP?
+
+Common Issues:
+- "node not found"       → Install Node.js from nodejs.org
+- "pnpm not found"       → Run: npm install -g pnpm
+- "Port already in use"  → Close other apps using port 5173
+- "Permission denied"    → Run: chmod +x setup.sh start.sh
+
+For more help, check INSTALLATION.md
+
+═══════════════════════════════════════════════════════════════════════════

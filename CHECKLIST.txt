@@ -1,0 +1,156 @@
+┌────────────────────────────────────────────────────────────┐
+│          LEGAL.ai - Installation Checklist ✓               │
+└────────────────────────────────────────────────────────────┘
+
+Follow this checklist step-by-step:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BEFORE YOU START
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ I have a Windows, Mac, or Linux computer
+□ I have an internet connection
+□ I have 15 minutes of free time
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 1: INSTALL NODE.JS (if you don't have it)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Go to: https://nodejs.org/
+□ Download the LTS version (green button)
+□ Run the installer
+□ Click "Next" through the installer
+□ Restart your computer (recommended)
+
+To check if it worked:
+□ Open Terminal/Command Prompt
+□ Type: node --version
+□ You should see: v20.x.x or similar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 2: EXTRACT THE PROJECT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Download: legal-ai-project.zip
+□ Right-click the zip file
+□ Choose "Extract All" or "Extract Here"
+□ Move the legal-ai folder to your Desktop (for easy access)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 3: RUN SETUP (ONE TIME ONLY)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WINDOWS USERS:
+□ Open the legal-ai folder
+□ Find and double-click: setup.bat
+□ Wait for it to complete (3-5 minutes)
+□ You'll see "Setup Complete! 🎉"
+□ Press any key to close
+
+MAC/LINUX USERS:
+□ Open Terminal
+□ Type: cd Desktop/legal-ai (or wherever you extracted it)
+□ Type: chmod +x setup.sh
+□ Type: ./setup.sh
+□ Wait for it to complete (3-5 minutes)
+□ You'll see "Setup Complete! 🎉"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 4: START THE APP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WINDOWS USERS:
+□ Open the legal-ai folder
+□ Find and double-click: start.bat
+□ Your browser will open automatically!
+
+MAC/LINUX USERS:
+□ Open Terminal
+□ Type: cd Desktop/legal-ai
+□ Type: ./start.sh
+□ Your browser will open automatically!
+
+Alternative (all users):
+□ Open Terminal/Command Prompt
+□ Navigate to legal-ai folder
+□ Type: pnpm dev
+□ Open browser to: http://localhost:5173/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 5: VERIFY IT'S WORKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Browser opens to localhost:5173
+□ I can see the LEGAL.ai dashboard
+□ The sidebar shows on the left (blue/teal color)
+□ I can see case statistics (Total Cases, Active Cases, etc.)
+□ I can click on a case to see details
+□ The AI Assistant panel is visible on the right
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COMMON ISSUES & SOLUTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "node is not recognized"
+□ Solution: Install Node.js from nodejs.org
+□ Restart your computer after installing
+
+Problem: "pnpm is not recognized"
+□ Solution: Open Terminal/Command Prompt
+□ Type: npm install -g pnpm
+□ Wait for it to complete
+□ Try setup again
+
+Problem: Setup fails
+□ Make sure you have internet connection
+□ Try running setup again
+□ Check if antivirus is blocking it
+
+Problem: Port 5173 already in use
+□ Close other development servers
+□ Or just use the new port shown in terminal
+
+Problem: Browser shows blank page
+□ Check terminal for errors
+□ Refresh the browser (Ctrl+R or Cmd+R)
+□ Clear browser cache
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HELPFUL FILES IN YOUR PROJECT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ README.md          - Project overview
+□ INSTALLATION.md    - Detailed installation guide
+□ SETUP_GUIDE.md     - Comprehensive setup documentation
+□ QUICK_START.txt    - Quick reference card
+□ FLOW_DIAGRAM.txt   - Visual installation flow
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AFTER INSTALLATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Bookmark: http://localhost:5173/
+□ Keep terminal window open while using the app
+□ To stop: Press Ctrl+C in terminal
+□ To start again: Double-click start.bat or run ./start.sh
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK COMMAND REFERENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+pnpm dev       → Start development server
+pnpm build     → Build for production
+Ctrl + C       → Stop the server
+node --version → Check Node.js version
+pnpm --version → Check pnpm version
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 CONGRATULATIONS!
+
+If you've checked all the boxes above, you're done!
+You now have LEGAL.ai running on your computer.
+
+Enjoy using your legal case management system!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
